@@ -1,2 +1,2 @@
 default:
-	gcc main.c -lncurses -o main
+	gcc main.c id3.c -lncurses -o main
